@@ -31,7 +31,10 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- **I. Code Quality & Simplicity**: Does the proposed solution favor simplicity and readability? Is there any evidence of over-engineering?
+- **II. Rigorous Testing**: Does the plan account for unit, integration, and/or end-to-end tests?
+- **III. Consistent User Experience**: If UI/UX is affected, does the plan address consistency with existing patterns?
+- **IV. Performance by Design**: Have performance implications been considered? Are there specific performance goals?
 
 ## Project Structure
 
