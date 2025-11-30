@@ -31,6 +31,7 @@ def test_cli_corrupted_file():
     Tests the CLI with a corrupted file.
     """
     corrupted_file_path = 'tests/integration/corrupted_file.pptx'
+    os.makedirs(os.path.dirname(corrupted_file_path), exist_ok=True)
     with open(corrupted_file_path, 'w') as f:
         f.write('this is not a pptx file')
     

@@ -124,3 +124,4 @@ create_sample_pptx.py
 # Test data
 tests/integration/corrupted_file.pptx
 tests/unit/sample_data/
+tests/tests/
